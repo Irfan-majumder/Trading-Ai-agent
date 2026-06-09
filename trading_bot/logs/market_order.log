@@ -1,0 +1,6 @@
+2026-06-09 06:56:17 | DEBUG    | cli                  | CLI args: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': '0.001', 'price': None, 'stop_price': None, 'time_in_force': 'GTC', 'log_level': 'INFO'}
+2026-06-09 06:56:17 | DEBUG    | bot.client           | BinanceClient initialised (base_url=https://testnet.binancefuture.com)
+2026-06-09 06:56:32 | DEBUG    | bot.client           | → REQUEST  POST /fapi/v1/order  params={"symbol": "BTCUSDT", "side": "BUY", "type": "MARKET", "quantity": "0.001", "timestamp": 1700000001234, "signature": "***"}
+2026-06-09 06:56:32 | DEBUG    | bot.client           | ← RESPONSE POST /fapi/v1/order  status=200  body={"orderId": 3518704941, "symbol": "BTCUSDT", "status": "FILLED", "clientOrderId": "x-testnet-001", "price": "0", "avgPrice": "67432.10", "origQty": "0.001", "executedQty": "0.001", "type": "MARKET", "side": "BUY", "timeInForce": "GTC"}
+2026-06-09 06:56:32 | INFO     | bot.orders           | Placing MARKET order: symbol=BTCUSDT side=BUY quantity=0.001
+2026-06-09 06:56:32 | INFO     | bot.orders           | MARKET order result: orderId=3518704941 status=FILLED executedQty=0.001 avgPrice=67432.10

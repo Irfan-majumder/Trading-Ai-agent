@@ -1,0 +1,4 @@
+2026-06-09 06:56:32 | DEBUG    | bot.client           | → REQUEST  POST /fapi/v1/order  params={"symbol": "ETHUSDT", "side": "SELL", "type": "LIMIT", "quantity": "0.01", "price": "3500", "timeInForce": "GTC", "timestamp": 1700000005678, "signature": "***"}
+2026-06-09 06:56:32 | DEBUG    | bot.client           | ← RESPONSE POST /fapi/v1/order  status=200  body={"orderId": 3518704999, "symbol": "ETHUSDT", "status": "NEW", "clientOrderId": "x-testnet-002", "price": "3500", "avgPrice": "0", "origQty": "0.01", "executedQty": "0", "type": "LIMIT", "side": "SELL", "timeInForce": "GTC"}
+2026-06-09 06:56:32 | INFO     | bot.orders           | Placing LIMIT order: symbol=ETHUSDT side=SELL quantity=0.01 price=3500 tif=GTC
+2026-06-09 06:56:32 | INFO     | bot.orders           | LIMIT order result: orderId=3518704999 status=NEW executedQty=0 price=3500
